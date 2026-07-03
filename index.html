@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zest Juice Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🍊 Riya Juice Bar</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#order">Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Riya Juice Bar</h1>
+            <p>Serving Up Vitamins + Minerals The Natural Way</p>
+            <a href="#order" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Fresh. Healthy. Natural.</h2>
+        <p>
+            Welcome to Riya Juice Bar. We serve fresh juices made with natural fruits,
+            vegetables, and healthy ingredients to refresh your day.
+        </p>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Juices Menu</h2>
+
+        <div class="menu-grid">
+
+            <div class="item">
+                <h3>Sweet Immunity</h3>
+                <p>Beets, orange, apple, spinach, ginger and bee pollen</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Minty Hind</h3>
+                <p>Carrot, ginger, mint, orange, celery and lime</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Stress Solution</h3>
+                <p>Cucumber, celery, pineapple, beet, basil and maca</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Lean Green</h3>
+                <p>Cucumber, lemon, apple, pear, grapefruit and greens</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Heartbeat</h3>
+                <p>Beet, pear, ginger, carrot, chia and wheat germ</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Flu Fighter</h3>
+                <p>Lemon, kale, orange, cucumber, ginger, turmeric and echinacea</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Pain Pain Go Away</h3>
+                <p>Pineapple, carrot, kale, turmeric and red pepper</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Happy Juice</h3>
+                <p>Kale, parsley, carrot, apple, goji and celery</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Orange Juice</h3>
+                <p>Freshly squeezed organic orange juice</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Hangover Helper</h3>
+                <p>Green apple, cucumber, kale, ginger, lemon and algae</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Zinger</h3>
+                <p>Carrot, green apple, lemon and ginger</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Immunity Rocket</h3>
+                <p>Beet, celery, parsley, green apple and ginger</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Shine On</h3>
+                <p>Carrot, celery, parsley and green apple</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Sweet Greens</h3>
+                <p>Apple, kale, cucumber, parsley, spinach and lemon</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+            <div class="item">
+                <h3>Beachy Greens</h3>
+                <p>Pineapple, apple, cucumber, kale, spinach, parsley and mint</p><span>8oz $5.50 | 12oz $6.50</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <h2>Place Your Order</h2>
+
+        <form onsubmit="sendOrder(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <select id="juice" required>
+                <option value="">Select Juice</option>
+                <option>Sweet Immunity</option>
+                <option>Minty Hind</option>
+                <option>Stress Solution</option>
+                <option>Lean Green</option>
+                <option>Heartbeat</option>
+                <option>Flu Fighter</option>
+                <option>Pain Pain Go Away</option>
+                <option>Happy Juice</option>
+                <option>Orange Juice</option>
+                <option>Hangover Helper</option>
+                <option>Zinger</option>
+                <option>Immunity Rocket</option>
+                <option>Shine On</option>
+                <option>Sweet Greens</option>
+                <option>Beachy Greens</option>
+            </select>
+
+            <select id="size" required>
+                <option value="">Select Size</option>
+                <option>8oz - $5.50</option>
+                <option>12oz - $6.50</option>
+            </select>
+
+            <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+            <textarea id="address" placeholder="Delivery Address" required></textarea>
+
+            <button type="submit">Order on WhatsApp</button>
+        </form>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📞 Phone: +91 98765 43210</p>
+        <p>📍 Address: Your City, India</p>
+        <a class="whatsapp" href="https://wa.me/919876543210" target="_blank">Chat on WhatsApp</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Riya Juice Bar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
